@@ -38,4 +38,4 @@ socket.on('reset', function() { // on a 'reset' message clean and reste firstMes
   ctx.clear();
 });
 ```
-The actual line of code that clears the context is 'ctx.clear();'.
+The actual line of code that clears the context is `ctx.clear();`.
