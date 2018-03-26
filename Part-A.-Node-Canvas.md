@@ -1,7 +1,7 @@
 ## 1. Where in this code does the drawing occur?
 
 The code occurs in the client.js in the socket event, 'new-pos'.
-`
+```
     socket.on('new-pos', function(newPosition) { // handling new sensor values
 
       //TODO: Map the incoming 10-bit numbers to the height and width of the screen.
@@ -22,7 +22,7 @@ The code occurs in the client.js in the socket event, 'new-pos'.
         previousPosition=newPosition; // update to the new position.
        }
     });
-`
+```
 
 ## 2. What are the inputs to the drawing function?
 
