@@ -1,6 +1,6 @@
 ## 1. Describe which sensors you are using as inputs and why.
 
-I am using potentiometers as the sensors for the input.
+I am using potentiometers as the sensors for the x and y values so that I can get a range of fixed values.
 
 ## 2. In what format does the server expect the X & Y values from the Arduino?
 
