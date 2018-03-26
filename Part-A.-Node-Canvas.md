@@ -4,9 +4,6 @@ The code occurs in the client.js in the socket event, 'new-pos'.
 ```
 socket.on('new-pos', function(newPosition) { // handling new sensor values
 
-  //TODO: Map the incoming 10-bit numbers to the height and width of the screen.
-  // See https://github.com/soulwire/sketch.js/wiki/API for sketch references
-
   if(firstMessage){ // if its the first message store that value as previous
     firstMessage=false;
     previousPosition=newPosition;
