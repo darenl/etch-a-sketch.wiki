@@ -1,6 +1,6 @@
 ## 1. Describe which sensors you are using as inputs and why.
 
-I am using potentiometers as the sensors for the x and y values so that I can get a range of fixed values.
+I am using potentiometers as the sensors for the x and y values so that I can get a range of fixed values. In addition, I use the button to reset the drawing context.
 
 ## 2. In what format does the server expect the X & Y values from the Arduino?
 
@@ -8,7 +8,7 @@ The server expects the X & Y values to be in a String, with the values separated
 
 ## 3. What else does the Arduino need to do? The sensorCode folder has an almost working example.
 
-The Arduino needs to read the values from the potentiometers and convert the values into the previously mentioned format. Then it must print the values to the Serial monitor. It must also make sure the baud rate for the Serial monitor is 115200 so that the Raspberry Pi can receive them.
+The Arduino needs to read the values from the potentiometers and convert the values into the previously mentioned format. Then it must write the values to the Serial bus. It must also make sure the port for the Serial connection is 115200 so that the Raspberry Pi can receive them.
 
 ## 4. What range of output X & Y values do you need? Is it better to map the values from the inputs to the outputs in the Arduino code, the Node code or Client code ? Why?
 
